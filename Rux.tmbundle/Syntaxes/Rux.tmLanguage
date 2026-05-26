@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>name</key>
+    <string>Rux</string>
+    <key>scopeName</key>
+    <string>source.rux</string>
+    <key>fileTypes</key>
+    <array>
+        <string>rux</string>
+    </array>
+    <key>patterns</key>
+    <array>
+        <dict>
+            <key>match</key>
+            <string>///.*$|//.*$</string>
+            <key>name</key>
+            <string>comment.line.double-slash.rux</string>
+        </dict>
+        <dict>
+            <key>begin</key>
+            <string>/\*</string>
+            <key>end</key>
+            <string>\*/</string>
+            <key>name</key>
+            <string>comment.block.rux</string>
+        </dict>
+
+        <dict>
+            <key>match</key>
+            <string>\b(if|else|for|while|do|break|continue|return)\b</string>
+            <key>name</key>
+            <string>keyword.control.rux</string>
+        </dict>
+        <dict>
+            <key>match</key>
+            <string>\b(func|class|struct|enum|union|type|let|var|const|as|async|import|export|extern|module)\b</string>
+            <key>name</key>
+            <string>keyword.other.rux</string>
+        </dict>
+
+        <dict>
+            <key>match</key>
+            <string>\b(int|int[0-9]+|uint|uint[0-9]+|float|float[0-9]+|char|char[0-9]+|bool|bool[0-9]+)\b</string>
+            <key>name</key>
+            <string>storage.type.rux</string>
+        </dict>
+
+        <dict>
+            <key>begin</key>
+            <string>"</string>
+            <key>end</key>
+            <string>"</string>
+            <key>name</key>
+            <string>string.quoted.double.rux</string>
+            <key>patterns</key>
+            <array>
+                <dict>
+                    <key>match</key>
+                    <string>\\.</string>
+                    <key>name</key>
+                    <string>constant.character.escape.rux</string>
+                </dict>
+            </array>
+        </dict>
+
+        <dict>
+            <key>match</key>
+            <string>\b(true|false|null)\b</string>
+            <key>name</key>
+            <string>constant.language.rux</string>
+        </dict>
+        <dict>
+            <key>match</key>
+            <string>\b(0x[0-9a-fA-F]+|0o[0-7]+|0b[01]+|[0-9]+(\.[0-9]+)?)([eE][+-]?[0-9]+)?(_?(int|uint|float)[0-9]*)?\b</string>
+            <key>name</key>
+            <string>constant.numeric.rux</string>
+        </dict>
+
+        <dict>
+            <key>match</key>
+            <string>@\[[^\]]*\]|@[A-Za-z_][A-Za-z0-9_]*</string>
+            <key>name</key>
+            <string>meta.preprocessor.rux</string>
+        </dict>
+    </array>
+</dict>
+</plist>
